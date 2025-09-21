@@ -1,0 +1,25 @@
+﻿<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            direction: ltr;
+            text-align: left;
+        }
+        h1 { color: darkblue; }
+    </style>
+</head>
+<body>
+    <h1>Invoice</h1>
+    <p>Name: <span th:text="${name}"></span></p>
+    <p>Date: <span th:text="${date}"></span></p>
+    <p>Amount: <span th:text="${amount}"></span></p>
+
+    <h3>Items</h3>
+    <ul>
+        <li th:each="item : ${items}" th:text="${item}"></li>
+    </ul>
+</body>
+</html>
